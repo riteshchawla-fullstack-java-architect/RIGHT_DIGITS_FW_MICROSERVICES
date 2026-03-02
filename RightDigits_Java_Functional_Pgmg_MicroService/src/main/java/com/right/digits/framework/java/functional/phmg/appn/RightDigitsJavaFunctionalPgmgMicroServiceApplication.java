@@ -7,6 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class RightDigitsJavaFunctionalPgmgMicroServiceApplication {
 
     public static void main(String[] args) {
+
+        SFTPClient.callSFTPServer();
+
         SpringApplication.run(RightDigitsJavaFunctionalPgmgMicroServiceApplication.class, args);
     }
 
